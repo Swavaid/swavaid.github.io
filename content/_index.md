@@ -40,13 +40,13 @@ research:
 #     text: "Add publications, talks, teaching, and CV updates."
 publications:
   - title: "LiSTEn: Lattice-Based Silent Threshold Encryption from Programmable Secret Sharing"
-    authors: "Jiahao Xuan, Amin Sakzad, Ron Steinfeld, and Muhammed F. Esgin"
+    authors: "**Jiahao Xuan**, Amin Sakzad, Ron Steinfeld, and Muhammed F. Esgin"
     venue: "IACR Cryptology ePrint Archive, 2026/3379"
     links:
       - label: "ePrint"
         url: "https://eprint.iacr.org/2026/3379"
   - title: "Receiver-Initiated Updatable Public Key Encryption: Construction, Security and Application"
-    authors: "Jiahao Xuan"
+    authors: "**Jiahao Xuan**"
     venue: "ACISP"
     links:
       - label: "paper"

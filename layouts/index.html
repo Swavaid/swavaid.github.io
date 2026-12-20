@@ -54,7 +54,7 @@
         {{ range .Params.publications }}
           <li>
             <strong>{{ .title }}</strong>{{ range .links }}&nbsp;<a href="{{ .url }}">[{{ .label }}]</a>{{ end }}<br>
-            {{ .authors }}<br>
+            {{ .authors | markdownify }}<br>
             <em>{{ .venue }}</em>
           </li>
         {{ end }}
